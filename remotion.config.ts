@@ -1,5 +1,5 @@
-import os from 'os';
-import {Config} from 'remotion';
+import {Config} from '@remotion/cli/config';
 
-Config.Rendering.setConcurrency(os.cpus().length);
-Config.Output.setOverwriteOutput(true);
+// "100%" uses every core the process is allowed to use.
+Config.setConcurrency('100%');
+Config.setOverwriteOutput(true);
